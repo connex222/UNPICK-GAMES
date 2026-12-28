@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://connex222.github.io/unpickgames/sitemap.xml
+Sitemap: https://connex222.github.io/UNPICK-GAMES/sitemap.xml
