@@ -81,6 +81,22 @@ h1 span{color:var(--lime)}
 .p2{left:38%;bottom:-14px;background:var(--cream);border-color:var(--ink);outline:4px solid var(--cream);transform:rotate(4deg)}
 .p3{right:2%;bottom:6px;background:var(--purple);transform:rotate(11deg)}
 
+.offer{position:relative;overflow:hidden;color:var(--cream);border-bottom:3px solid var(--ink);background:repeating-conic-gradient(from 0deg at 82% 50%,#8B2CF5 0 9deg,#7A1FE0 9deg 18deg)}
+.offerw{padding-top:44px;padding-bottom:48px;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:center;justify-content:space-between}
+.offert{flex:1 1 520px;min-width:0}
+.offer h2{font-size:clamp(46px,7.4vw,96px);line-height:.95;margin:0 0 16px;text-shadow:4px 4px 0 var(--ink)}
+.offer p{margin:0 0 22px;font-size:22px;line-height:1.45;font-weight:700;max-width:640px}
+.coupon{display:inline-flex;flex-wrap:wrap;gap:12px 18px;align-items:center;background:var(--lime);color:var(--ink);border:4px dashed var(--ink);border-radius:20px;padding:14px 18px;box-shadow:8px 8px 0 var(--ink)}
+.coupon b{font-family:Fredoka,sans-serif;font-size:clamp(44px,5vw,58px);line-height:1;letter-spacing:.04em;user-select:all}
+.coupon .btn{font-size:20px;padding:10px 20px;background:#fff;cursor:pointer}
+.offer .small{color:var(--cream);font-size:18px;margin:22px 0 0;font-weight:500}
+.burst{flex:none;width:clamp(170px,22vw,270px);aspect-ratio:1;margin:0 auto;display:grid;place-content:center;text-align:center;color:var(--ink);background:var(--lime);font-family:Fredoka,sans-serif;font-weight:700;line-height:.95;clip-path:polygon(50% 0,59% 13%,73% 5%,76% 20%,92% 18%,88% 33%,100% 42%,89% 52%,99% 65%,84% 70%,86% 86%,70% 84%,64% 98%,52% 88%,40% 99%,34% 85%,18% 88%,18% 72%,2% 68%,11% 54%,0 43%,13% 34%,7% 19%,23% 20%,27% 5%,41% 13%);animation:pop 2.4s ease-in-out infinite}
+.burst b{font-size:clamp(64px,8.5vw,104px)}.burst span{font-size:clamp(18px,2.1vw,25px)}
+@keyframes pop{0%,100%{transform:rotate(-7deg) scale(1)}50%{transform:rotate(5deg) scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.burst{animation:none;transform:rotate(-7deg)}}
+.codebar{position:sticky;top:0;z-index:5;background:var(--lime);color:var(--ink);border-bottom:3px solid var(--ink);text-align:center;font-weight:800;font-size:19px;padding:12px 16px}
+.codebar b{font-family:Fredoka,sans-serif;font-size:1.2em;letter-spacing:.04em;user-select:all}
+
 .sec{border-bottom:3px solid var(--ink)}
 h2{margin:0 0 12px;font-weight:700;font-size:clamp(36px,4.4vw,56px);line-height:1.05}
 .sub{margin:0 0 40px;font-size:21px;color:#4A4458;max-width:820px;line-height:1.45}
@@ -161,6 +177,17 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
   </div>
 </header>
 <main id="main">
+<section class="offer" aria-labelledby="offer-h">
+  <div class="wrap offerw">
+    <div class="offert">
+      <h2 id="offer-h">Pick any game.<br>Pay nothing.</h2>
+      <p>The first 1,000 orders are free. Choose a game, press Buy, and type this code at the checkout:</p>
+      <div class="coupon"><b id="code">UNPICK1000</b><button class="btn" id="copy" type="button">Copy code</button></div>
+      <p class="small">Check the total says £0 before you finish. Yours to keep after the offer ends. <a href="terms.html" style="color:inherit">Terms</a></p>
+    </div>
+    <div class="burst" aria-hidden="true"><b>£0</b><span>first 1,000<br>orders</span></div>
+  </div>
+</section>
 <section class="hero" id="top">
   <div class="wrap herow">
     <div class="herot">
@@ -201,6 +228,7 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
 </section>
 
 <section id="games" class="sec games">
+  <p class="codebar" style="margin:0">Free with code <b>UNPICK1000</b> at the checkout. First 1,000 orders only.</p>
   <div class="wrap pad">
     <h2>Party games on sale now</h2>
     <p class="sub">Family quizzes, comedy game shows, card games, darts, dice and strategy board games. Each one is a single payment, and you can play it as often as you like.</p>
@@ -551,6 +579,10 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
         <p>A TV with a web browser (or a laptop plugged into the TV), an internet connection, and a phone for each player. Any modern iPhone or Android phone works.</p>
       </details>
       <details>
+        <summary><span>How do I get a game free?</span><span class="plus" aria-hidden="true">+</span></summary>
+        <p>Press Buy on the game you want, then type UNPICK1000 in the coupon box at the checkout. Check the total says £0 before you finish. Your key arrives by email. The offer ends after 1,000 orders.</p>
+      </details>
+      <details>
         <summary><span>Does everyone need to buy the game?</span><span class="plus" aria-hidden="true">+</span></summary>
         <p>No. Only the person with the TV buys it. Everyone else joins free by scanning the code on the TV with their phone.</p>
       </details>
@@ -589,5 +621,13 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
     <p class="small">© 2026 Unpick Games, Bury, UK. Payments are handled securely by Payhip.</p>
   </div>
 </footer>
+<script>
+document.getElementById('copy').onclick=function(){
+  var b=this,c=document.getElementById('code');
+  function pick(){getSelection().selectAllChildren(c);b.textContent='Now copy it';}
+  if(!navigator.clipboard)return pick();
+  navigator.clipboard.writeText(c.textContent).then(function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy code';},2500);},pick);
+};
+</script>
 </body>
 </html>
