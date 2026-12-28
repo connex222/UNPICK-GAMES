@@ -94,8 +94,9 @@ h1 span{color:var(--lime)}
 .burst b{font-size:clamp(64px,8.5vw,104px)}.burst span{font-size:clamp(18px,2.1vw,25px)}
 @keyframes pop{0%,100%{transform:rotate(-7deg) scale(1)}50%{transform:rotate(5deg) scale(1.07)}}
 @media (prefers-reduced-motion:reduce){.burst{animation:none;transform:rotate(-7deg)}}
-.codebar{position:sticky;top:0;z-index:5;background:var(--lime);color:var(--ink);border-bottom:3px solid var(--ink);text-align:center;font-weight:800;font-size:19px;padding:12px 16px}
-.codebar b{font-family:Fredoka,sans-serif;font-size:1.2em;letter-spacing:.04em;user-select:all}
+html{scroll-padding-top:90px}
+.codebar{margin:0;position:sticky;top:0;z-index:5;background:var(--lime);color:var(--ink);border-bottom:3px solid var(--ink);text-align:center;font-weight:800;font-size:19px;padding:12px 16px}
+.codebar strong,.codebar b{font-family:Fredoka,sans-serif;font-size:1.2em;letter-spacing:.04em;user-select:all}
 
 .sec{border-bottom:3px solid var(--ink)}
 h2{margin:0 0 12px;font-weight:700;font-size:clamp(36px,4.4vw,56px);line-height:1.05}
@@ -188,6 +189,7 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
     <div class="burst" aria-hidden="true"><b>£0</b><span>first 1,000<br>orders</span></div>
   </div>
 </section>
+<p class="codebar"><strong>100% FREE</strong> for the first 1,000 orders. Use code <b>UNPICK1000</b></p>
 <section class="hero" id="top">
   <div class="wrap herow">
     <div class="herot">
@@ -228,7 +230,6 @@ footer a{color:var(--cream)}footer a:hover{color:var(--lime)}
 </section>
 
 <section id="games" class="sec games">
-  <p class="codebar" style="margin:0">Free with code <b>UNPICK1000</b> at the checkout. First 1,000 orders only.</p>
   <div class="wrap pad">
     <h2>Pick your party game</h2>
     <p class="sub">Family quizzes, comedy game shows, card games, darts, dice and strategy board games. Games with a price are a single payment, and you can play them as often as you like.</p>
